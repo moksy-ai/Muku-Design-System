@@ -1,186 +1,252 @@
 /* ================================================
 Covers all HTML content tags used in landing pages that are Compatible with Bootstrap 4
 ================================================ */
-
+  /* Add the google font cdn here */
 :root {
-    /* Font Families */
-    --font-primary: 'Poppins', sans-serif;
-    --font-secondary: 'Playfair Display', serif;
+  /* Font Families */
+  --font-primary: 'Poppins', sans-serif;
+  --font-secondary: 'Playfair Display', serif;
 
-    /* Font Sizes */
-    --font-size-xs: 0.75rem; /* 12px *//* Extra Small Text */
-    --font-size-sm: 0.875rem;/* 14px *//* Small Text */
-    --font-size-base: 1rem;/* 16px *//* Body Text (Normal) */
-    --font-size-md: 1.125rem;/* 18px *//* Medium Text */
-    --font-size-lg: 1.5rem;/* 24px *//* Large Heading */
-    --font-size-xl: 2rem;/* 32px *//* Extra Large Heading */
-    --font-size-xxl: 3rem;/* 48px *//* Hero Title */
+  /* Font Sizes */
+  --font-size-xs: 0.75rem;
+  /* 12px */
+  /* Extra Small Text */
+  --font-size-sm: 0.875rem;
+  /* 14px */
+  /* Small Text */
+  --font-size-base: 1rem;
+  /* 16px */
+  /* Body Text (Normal) */
+  --font-size-md: 1.125rem;
+  /* 18px */
+  /* Medium Text */
+  --font-size-lg: 1.5rem;
+  /* 24px */
+  /* Large Heading */
+  --font-size-xl: 2rem;
+  /* 32px */
+  /* Extra Large Heading */
+  --font-size-xxl: 3rem;
+  /* 48px */
+  /* Hero Title */
 
-    /* Font Weights */
-    --font-weight-light: 300;
-    --font-weight-regular: 400;
-    --font-weight-medium: 500;
-    --font-weight-semibold: 600;
-    --font-weight-bold: 700;
-    --font-weight-extrabold: 800;
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
 
-    /* Line Heights */
-    --line-height-xs: 1.2;
-    --line-height-sm: 1.4;
-    /* Tight line spacing */
-    --line-height-base: 1.6;
-    /* Tight line spacing */
-    --line-height-lg: 1.8;
-    /* Default for body text */
-    /* Relaxed spacing (e.g. hero sections) */
+  /* Line Heights */
+  --line-height-xs: 1.2;
+  --line-height-sm: 1.4;
+  /* Tight line spacing */
+  --line-height-base: 1.6;
+  /* Tight line spacing */
+  --line-height-lg: 1.8;
+  /* Default for body text */
+  /* Relaxed spacing (e.g. hero sections) */
 
-    /* Spacing  */
-    --spacing-xs: 0.25rem;  /* 4px */
-    --spacing-sm: 0.5rem;   /* 8px */
-    --spacing-md: 1rem;     /* 16px */
-    --spacing-lg: 1.5rem;   /* 24px */
-    --spacing-xl: 2rem;     /* 32px */
-    --spacing-xxl: 3rem;    /* 48px */
- 
-    /* Letter Spacing */
-    --letter-spacing-tight: -0.5px;
-    --letter-spacing-normal: 0px;
-    --letter-spacing-wide: 0.5px;
+  /* Spacing  */
+  --spacing-xs: 0.25rem;
+  /* 4px */
+  --spacing-sm: 0.5rem;
+  /* 8px */
+  --spacing-md: 1rem;
+  /* 16px */
+  --spacing-lg: 1.5rem;
+  /* 24px */
+  --spacing-xl: 2rem;
+  /* 32px */
+  --spacing-xxl: 3rem;
+  /* 48px */
 
-    /* Brand Colors */
-    --color-primary: #00A2FF;
-    --color-secondary: #007ACC;
-    --color-tertiary: #005F99;
+  /* Letter Spacing */
+  --letter-spacing-tight: -0.5px;
+  --letter-spacing-normal: 0px;
+  --letter-spacing-wide: 0.5px;
 
-    /* Background Colors */
-    --color-white: #F5F5F5;
-    --color-background-primary: #FFFFFF;
-    --color-background-secondary: #F0F4F8;
+  /* Brand Colors */
+  --color-primary: #00A2FF;
+  --color-secondary: #007ACC;
+  --color-tertiary: #005F99;
 
-    /* Text Colors */
-    --color-text-primary: #212121;
-    --color-text-secondary: #757575;
+  /* Background Colors */
+  --color-white: #F5F5F5;
+  --color-bg-dark: #040404;
+  --color-background-primary: #FFFFFF;
+  --color-background-secondary: #F0F4F8;
 
-    /* Status Colors */
-    --color-alert: #D32F2F;
-    --color-warning: #FFA000;
-    --color-success: #4CAF50;
-    --color-info: #2196F3;
-    --color-disabled: #BDBDBD;
+  /* Text Colors */
+  --color-text-primary: #212121;
+  --color-text-secondary: #757575;
 
-    /* UI States */
-    --hover: #0086CC;
-    --focus-color: #2196F3;
+  /* Status Colors */
+  --color-alert: #D32F2F;
+  --color-warning: #FFA000;
+  --color-success: #4CAF50;
+  --color-info: #2196F3;
+  --color-disabled: #BDBDBD;
 
-    /* Borders */
-    --border-color: #E0E0E0;
-    --input-background: #FFFFFF;
-    --input-border: #BDBDBD;
+  /* UI States */
+  --hover: #0086CC;
+  --focus-color: #2196F3;
 
-    /* Shadows */
-    --shadow: rgba(0, 0, 0, 0.2);
+  /* Borders */
+  --border-color: #E0E0E0;
+  --input-background: #FFFFFF;
+  --input-border: #BDBDBD;
 
-    /* Dark Mode (Optional Extension Later) */
-    --dark: #353535;
+  /* Shadows */
+  --shadow: rgba(0, 0, 0, 0.2);
 
-    /* Neutral Colors */
-    --neutral-light: #e0e0e0; /* Dividers, borders, light backgrounds */
-    --neutral-dark: #616161; /* Secondary text, muted labels */
+  /* Dark Mode (Optional Extension Later) */
+  --dark: #353535;
 
-    /* Link Color */
-    --color-link: #007ACC; /* Same as secondary, or customise separately */
+  /* Neutral Colors */
+  --neutral-light: #e0e0e0;
+  /* Dividers, borders, light backgrounds */
+  --neutral-dark: #616161;
+  /* Secondary text, muted labels */
 
-    /* Hover States */
-    --color-hover-primary: #0086CC; /* Already defined as --hover, but now named clearly */
-    --color-hover-secondary: #0066B2; /* Darker hover for secondary buttons */
+  /* Link Color */
+  --color-link: #007ACC;
+  /* Same as secondary, or customise separately */
 
-    /* Disabled States */
-    --color-disabled-background: #E0E0E0; /* Light grey background for disabled buttons */
-    --color-disabled-text: #9E9E9E; /* Muted text for disabled elements */
+  /* Hover States */
+  --color-hover-primary: #0086CC;
+  /* Already defined as --hover, but now named clearly */
+  --color-hover-secondary: #0066B2;
+  /* Darker hover for secondary buttons */
 
-    /* Border States */
-    --color-border-hover: #90CAF9; /* Light blue for focused or hovered input borders */
-    --color-border-focus: #42A5F5; /* Stronger blue for focused inputs */
+  /* Disabled States */
+  --color-disabled-background: #E0E0E0;
+  /* Light grey background for disabled buttons */
+  --color-disabled-text: #9E9E9E;
+  /* Muted text for disabled elements */
 
-    /* Shadows */
-    --shadow-light: rgba(0, 0, 0, 0.05); /* Soft card shadow */
-    --shadow-dark: rgba(0, 0, 0, 0.3); /* Deeper modal or dropdown shadow */
+  /* Border States */
+  --color-border-hover: #90CAF9;
+  /* Light blue for focused or hovered input borders */
+  --color-border-focus: #42A5F5;
+  /* Stronger blue for focused inputs */
 
-    /* Container Widths */
-    --container-width: 1200px; /* Max width for landing page containers */
-    --gutter-width: 24px; /* Space between columns or sections */
+  /* Shadows */
+  --shadow-light: rgba(0, 0, 0, 0.05);
+  /* Soft card shadow */
+  --shadow-dark: rgba(0, 0, 0, 0.3);
+  /* Deeper modal or dropdown shadow */
 
-    /* Border Radius */
-    --border-radius-sm: 4px;
-    --border-radius-md: 8px;
-    --border-radius-lg: 16px;
+  /* Container Widths */
+  --container-width: 1200px;
+  /* Max width for landing page containers */
+  --gutter-width: 24px;
+  /* Space between columns or sections */
 
-     /* Button Border Radius Tokens*/
+  /* Border Radius */
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 16px;
 
-    --btn-radius-xs: 2px;    /* Very small rounding (almost sharp) */
-    --btn-radius-sm: 4px;    /* Slightly rounded (small buttons) */
-    --btn-radius-md: 8px;    /* Normal rounded buttons (default) */
-    --btn-radius-lg: 16px;   /* Big pill-shaped buttons */
-    --btn-radius-full: 9999px; /* Full pill shape (for rounded buttons like "Join Now") */
+  /* Button Border Radius Tokens*/
 
-    /* Opacity Levels */
-    --opacity-disabled: 0.6; /* For making disabled buttons semi-transparent */
+  --btn-radius-xs: 2px;
+  /* Very small rounding (almost sharp) */
+  --btn-radius-sm: 4px;
+  /* Slightly rounded (small buttons) */
+  --btn-radius-md: 8px;
+  /* Normal rounded buttons (default) */
+  --btn-radius-lg: 16px;
+  /* Big pill-shaped buttons */
+  --btn-radius-full: 9999px;
+  /* Full pill shape (for rounded buttons like "Join Now") */
+
+  /* Opacity Levels */
+  --opacity-disabled: 0.6;
+  /* For making disabled buttons semi-transparent */
 }
 
-*, *::before, *::after {
-    box-sizing: border-box;
-  }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
 html {
-    scroll-behavior: smooth;
-    font-size: 100%; /* Keep 16px = 1rem */
-  }
+  scroll-behavior: smooth;
+  font-size: 100%;
+  /* Keep 16px = 1rem */
+}
+
 body {
-    min-height: 100vh;
-    font-family: var(--font-primary);
-    font-size: var(--font-size-base);
-    line-height: var(--line-height-base);
-    color: var(--color-text-primary);
-    background-color: var(--color-background-primary);
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-  }
+  min-height: 100vh;
+  font-family: var(--font-primary);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text-primary);
+  background-color: var(--color-background-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
 /* ===== Headings ===== */
-  h1, h2 {
-    font-family: var(--font-secondary);
-    font-weight: var(--font-weight-bold);
-    color: var(--color-primary);
-    line-height: var(--line-height-xs);
-    margin-bottom: var(--gutter-width);
-    letter-spacing: var(--letter-spacing-tight);
-    text-transform: capitalize; 
-  }
-  
-  h1 {
-    font-size: var(--font-size-xxl); /* 48px */
-  }
-  
-  h2 {
-    font-size: var(--font-size-xl); /* 32px */
-  }
+h1,
+h2 {
+  font-family: var(--font-secondary);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  line-height: var(--line-height-xs);
+  margin-bottom: var(--gutter-width);
+  letter-spacing: var(--letter-spacing-tight);
+  text-transform: capitalize;
+}
 
-  h3, h4, h5, h6 {
-    font-family: var(--font-primary);
-    font-weight: var(--font-weight-semibold);
-    color: var(--color-secondary);
-    line-height: var(--line-height-sm);
-    margin-bottom: var(--gutter-width);
-    letter-spacing: var(--letter-spacing-normal);
-    text-transform: none;
-  }
-  
-  h3 { font-size: var(--font-size-lg); /* 24px */ }
-  h4 { font-size: var(--font-size-md); /* 18px */ }
-  h5 { font-size: var(--font-size-base); /* 16px */ }
-  h6 { font-size: var(--font-size-sm); /* 14px */ 
-    text-transform: uppercase;
-    letter-spacing: var(--letter-spacing-wide);}
+h1 {
+  font-size: var(--font-size-xxl);
+  /* 48px */
+}
 
+h2 {
+  font-size: var(--font-size-xl);
+  /* 32px */
+}
+
+
+h3 {
+  font-size: var(--font-size-lg);
+  /* 24px */
+}
+
+h4 {
+  font-size: var(--font-size-md);
+  /* 18px */
+}
+
+h5 {
+  font-size: var(--font-size-base);
+  /* 16px */
+}
+
+h6 {
+  font-size: var(--font-size-sm);
+  /* 14px */
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-secondary);
+  line-height: var(--line-height-sm);
+  margin-bottom: var(--gutter-width);
+  letter-spacing: var(--letter-spacing-normal);
+  text-transform: none;
+}
 
 /* ===== Paragraphs ===== */
 p {
@@ -189,7 +255,7 @@ p {
   line-height: var(--line-height-base);
   color: var(--color-text-primary);
   margin-bottom: var(--gutter-width);
-  max-width: 45rem; /* ✅ Scalable paragraph width */
+  /* ✅ Scalable paragraph width */
 }
 
 .lead {
@@ -197,7 +263,7 @@ p {
   font-weight: var(--font-weight-regular);
   color: var(--color-primary);
   line-height: var(--line-height-lg);
-  max-width: 720px; /* 🆕 Optional for consistency */
+  /* 🆕 Optional for consistency */
 }
 
 /* ===== Inline Text Elements ===== */
@@ -227,7 +293,8 @@ mark {
 abbr[title] {
   border-bottom: 1px dotted;
   cursor: help;
-  text-decoration: underline dotted; /* Better for accessibility */
+  text-decoration: underline dotted;
+  /* Better for accessibility */
 }
 
 /* Line Break */
@@ -241,7 +308,7 @@ br {
   background-color: var(--color-primary);
   color: var(--color-background-primary);
   padding: 0 var(--spacing-xs);
-}    
+}
 
 /*  Links  */
 a {
@@ -276,7 +343,8 @@ blockquote cite {
 }
 
 /* ===== Lists ===== */
-ul, ol {
+ul,
+ol {
   padding-left: var(--gutter-width);
   margin-bottom: var(--gutter-width);
 }
@@ -287,7 +355,11 @@ li {
 }
 
 /* ===== Media Elements ===== */
-img, picture, video, canvas, iframe {
+img,
+picture,
+video,
+canvas,
+iframe {
   display: block;
   max-width: 100%;
   height: auto;
@@ -304,7 +376,8 @@ audio {
 }
 
 /* ===== Buttons ===== */
-button, .btn {
+button,
+.btn {
   font-family: var(--font-primary);
   font-size: var(--font-size-base);
   font-weight: var(--font-weight-semibold);
@@ -321,7 +394,10 @@ form {
   width: 100%;
 }
 
-input, textarea, select, option {
+input,
+textarea,
+select,
+option {
   font: inherit;
   font-size: var(--font-size-base);
   color: var(--color-text-primary);
@@ -333,7 +409,9 @@ input, textarea, select, option {
   transition: border-color 0.3s ease;
 }
 
-input:focus, textarea:focus, select:focus {
+input:focus,
+textarea:focus,
+select:focus {
   border-color: var(--color-border-focus);
   outline: none;
 }
@@ -346,12 +424,20 @@ label {
 }
 
 /* ===== Structural Tags ===== */
-header, footer, main, section, article, aside, nav, div {
+header,
+footer,
+main,
+section,
+article,
+aside,
+nav,
+div {
   display: block;
 }
 
 /* ===== Special Interactive Elements ===== */
-details, summary {
+details,
+summary {
   font-size: var(--font-size-base);
   cursor: pointer;
 }
@@ -364,7 +450,8 @@ dialog {
 }
 
 /* ===== Progress & Meter Elements ===== */
-progress, meter {
+progress,
+meter {
   width: 100%;
   height: 1.25rem;
 }
@@ -401,7 +488,8 @@ thead {
   background-color: var(--color-background-secondary);
 }
 
-th, td {
+th,
+td {
   padding: var(--spacing-sm) var(--spacing-md);
   text-align: left;
   border-bottom: 1px solid var(--neutral-light);
@@ -410,25 +498,29 @@ th, td {
 
 /* Section Spacing System (Bootstrap 4 Compatible) */
 section {
-  padding-top: var(--spacing-lg); /* 32px */
+  padding-top: var(--spacing-lg);
+  /* 32px */
   padding-bottom: var(--spacing-lg);
 }
 
 /* Tighter Sections (Optional) */
 .section-tight {
-  padding-top: var(--spacing-md); /* 16px */
+  padding-top: var(--spacing-md);
+  /* 16px */
   padding-bottom: var(--spacing-md);
 }
 
 /* Loose Sections (Hero, Important sections) */
 .section-loose {
-  padding-top: var(--spacing-xl); /* 48px */
+  padding-top: var(--spacing-xl);
+  /* 48px */
   padding-bottom: var(--spacing-xl);
 }
 
 /* Space between consecutive sections */
 section + section {
-  margin-top: var(--spacing-md); /* 16px */
+  margin-top: var(--spacing-xxl);
+  /* 16px */
 }
 
 
@@ -437,14 +529,13 @@ section + section {
   padding: 0;
 }
 
-.hero-section {
-  padding-top: var(--spacing-xl); /* 48px */
-  padding-bottom: var(--spacing-xl);
-  background-color: var(--color-background-primary);
+.hero{
+  margin-top: 0;
 }
 
 .footer {
-  padding-top: var(--spacing-md); /* 16px */
+  padding-top: var(--spacing-md);
+  /* 16px */
   padding-bottom: 0;
   background-color: var(--color-dark);
   color: var(--color-white);
@@ -466,18 +557,29 @@ section + section {
 .responsive-wrapper {
   width: 100%;
   overflow-x: auto;
-  -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
-  padding-bottom: var(--spacing-sm); /* Optional: small space if scrollbar appears */
+  -webkit-overflow-scrolling: touch;
+  /* Smooth scrolling on iOS */
+  padding-bottom: var(--spacing-sm);
+  /* Optional: small space if scrollbar appears */
 }
 
 /* Ensure child elements behave */
-.responsive-wrapper > table,
-.responsive-wrapper > img,
-.responsive-wrapper > iframe,
-.responsive-wrapper > video,
-.responsive-wrapper > canvas {
+.responsive-wrapper>table,
+.responsive-wrapper>img,
+.responsive-wrapper>iframe,
+.responsive-wrapper>video,
+.responsive-wrapper>canvas {
   min-width: 100%;
   max-width: 100%;
   height: auto;
   display: block;
+}
+
+.navbar {
+  display: contents !important;
+}
+
+header {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
 }
